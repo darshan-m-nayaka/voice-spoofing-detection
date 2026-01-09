@@ -1,0 +1,140 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# IDE - VS Code
+.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+*.code-workspace
+
+# IDE - PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Jupyter Notebook
+.ipynb_checkpoints
+
+# Model Files (Large - should be downloaded separately)
+*.pt
+*.pth
+*.pkl
+*.h5
+*.ckpt
+*.safetensors
+xlsr2_300m.pt
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Dataset Files (Large - exclude from repo)
+datasets/
+training_output/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.mp4
+*.aac
+
+# Results and Logs
+results.csv
+results.xlsx
+*.log
+uvicorn.log
+*.csv
+*.xlsx
+
+# Temporary Files
+_tmp_audio/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# SSL/Keys
+*.key
+*.pem
+*.crt
+*.cert
+
+# Audio Processing Temp Files
+*.flac
+*.wav.tmp
+
+# Test Files (optional - uncomment if you want to exclude test audio)
+# test_files/
+
+# Large SSL Repository (if included)
+# SSL_Anti-spoofing-main/
+
+# Coverage Reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Project Specific
+*.pyc
+__pycache__/
+.pytest_cache/
